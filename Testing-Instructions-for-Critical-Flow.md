@@ -192,3 +192,60 @@ After saving the setting and logging in with the selected user account, the user
 ***
 
 
+### NLU - Verify Setting Post Types to Classify
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+1. Access the 'Post Types to Classify' setting.
+1. Activate the Classify feature for a specific post type (e.g., WP Post).
+1. Save the setting to apply changes.
+1. Log in as a user with post/page management access.
+1. Open a post that has been enabled in the setting, such as a WP Post.
+
+**Expected Result:**
+
+The Classify setting should be visible in the sidebar, indicating that the classification feature is available for the selected post type. 
+
+***
+
+### NLU - Negative Test - Verify Setting 'Post Types to Classify' 
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+1. Access the 'Post Types to Classify' setting.
+1. Ensure that the Classify feature is disabled for all post types.
+1. Save the setting to apply changes.
+1. Log in as a user with post/page management access.
+1. Open a post type that has been disabled for classification (e.g., WP Post).
+
+**Expected Result:**
+
+The Classify setting should not appear in the sidebar of WP Post Type., indicating that the classification feature is not available for the selected post type. This ensures that the negative scenario is correctly handled, and users are unable to access the classification feature for post types that have not been enabled in the setting.
+
+***
+
+### NLU - Test Case for Classify Feature for Custom Post Type
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard > Tools > ClassifAI > Language Processing > IBM Watson > Natural Language Understanding Screen.
+1. Access the 'Post Types to Classify' setting.
+1. Create a new Custom Post Type (e.g., Poems.) Refer to this [guide](https://www.wpbeginner.com/wp-tutorials/how-to-create-custom-post-types-in-wordpress/) if the site doesn't have any CPT
+1. Enable the Classify feature for a custom post type (e.g., Poems.)
+1. Save the setting to apply changes.
+1. Log in as a user with post/page management access.
+1. Create a new post of the custom post type Poems. 
+
+![Screenshot 2024-01-03 at 8 57 34 PM](https://github.com/10up/classifai/assets/6384299/ebbce248-61ac-4c62-ae91-57a9bd555f52)
+
+**Expected Result:**
+
+1. Newly created CPT should be visible in the list of options of Post Types to Classify.
+2. The Classify setting should be visible in the sidebar when editing the post of the custom post type e.g., Poems. 
+
+***
+
+
+
