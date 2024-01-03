@@ -190,3 +190,5 @@ After saving the setting and logging in with the selected user account, the user
 2. After enabling the setting 'Opt out of using the classify content feature.' user should not see the ClassifAI features on edit/new post/page. 
 
 ***
+
+
