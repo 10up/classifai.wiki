@@ -321,9 +321,37 @@ The taxonomy fields should be automatically filled with relevant tags based on t
 4. Ensure the 'Automatically Tag Content on Update' setting is disabled.
 5. Check the status of the 'Suggest Terms & Tags' button.
 
+![Screenshot 2024-01-04 at 7 37 59 PM](https://github.com/10up/classifai/assets/6384299/b3f4e83c-2c48-4c3b-be47-97f7f80c5173)
+
 **Expected Result:**
 
 The 'Suggest Terms & Tags' button should be enabled, allowing users to manually suggest terms and tags when the 'Automatically Tag Content on Update' setting is disabled.
 
 ***
+
+### To verify that the 'Confirm Post Classification' pop-up appears when clicking the 'Suggest Terms & Tags' button on the post/page editor.
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard.
+2. Go to a 'Post' or 'Page' creation/editing screen.
+3. Locate the 'Suggest Terms & Tags' button.
+4. Click on the 'Suggest Terms & Tags' button.
+
+<details>
+  <summary>Screenshot</summary>
+
+![Screenshot 2024-01-04 at 7 43 30 PM](https://github.com/10up/classifai/assets/6384299/a18c0a57-13d0-48ba-a77b-58954e2edff1)
+
+
+
+</details>
+
+**Expected Result:**
+
+A 'Confirm Post Classification' pop-up should appear, requesting confirmation before proceeding with term and tag suggestions. The pop-up should provide options to add or remove terms. 
+
+***
+
+
 
