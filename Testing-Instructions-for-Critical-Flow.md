@@ -285,7 +285,7 @@ The Classify setting should not appear in the sidebar of WP Post Type., indicati
 |--------|--------|
 | ![Screenshot 2024-01-04 at 5 01 04 PM](https://github.com/10up/classifai/assets/6384299/39797c4d-2393-4f17-a549-6d1218d222e8) | ![Screenshot 2024-01-04 at 5 07 27 PM](https://github.com/10up/classifai/assets/6384299/9e457522-a320-4ded-b4fe-3ccc09bd00c2) |
  
-</detais> 
+</details> 
 
 **Expected Result:** 
 
