@@ -293,7 +293,6 @@ Only the enabled taxonomies (e.g., Category) appear for classification.
 
 ***
 
-
 ### To verify that the 'Automatically Tag Content on Update' setting correctly fills taxonomy fields when enabled on the post/page editor.
 
 **Test Steps:**
