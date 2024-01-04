@@ -310,9 +310,7 @@ The taxonomy fields should be automatically filled with relevant tags based on t
 
 ***
 
-###  'Automatically Tag Content on Update' Setting Disabled. 
-
-**To verify that, when the 'Automatically Tag Content on Update' setting is disabled, the 'Suggest Terms & Tags' button is enabled on the post/page editor.**
+### To verify that, when the 'Automatically Tag Content on Update' setting is disabled, the 'Suggest Terms & Tags' button is enabled on the post/page editor.
 
 
 **Test Steps:**
