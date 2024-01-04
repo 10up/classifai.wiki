@@ -247,5 +247,47 @@ The Classify setting should not appear in the sidebar of WP Post Type., indicati
 
 ***
 
+### NLU - To verify that the NLU Taxonomies options work as expected on the setting page.
 
+**Test Steps:**
+
+1. Navigate to the WP Dashboard.
+2. Go to 'Tools' > 'ClassifAI' > 'Language Processing' > 'IBM Watson' > 'Natural Language Understanding' Screen.
+3. Ensure that checkbox options for Category, Keyword, Entity, and Concept are available.
+4. Select the option for any taxonomy (e.g., Category).
+5. Set the Threshold value for the taxonomy.
+6. Select the Category Taxonomy option from the dropdown(e.g., Watson Category)
+7. Save the changes.
+8. Navigate to the 'Preview Language Processing' screen.
+
+**Expected Result:** 
+
+1. Verify that all enabled taxonomy(ies) (e.g., Category) appear under the 'Preview Language Processing' screen.
+2. The selected taxonomy appears in the preview, indicating a successful setup.
+
+***
+
+### To verify that only enabled taxonomies appear under Post/Pages for ClassifAI.
+
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard.
+2. Go to 'Tools' > 'ClassifAI' > 'Language Processing' > 'IBM Watson' > 'Natural Language Understanding' Screen.
+3. Enable some taxonomies (e.g., Category) for ClassifAI.
+4. Save the changes.
+5. Navigate to a 'Post' or 'Page' creation/editing screen.
+6. Check the available taxonomies for classification in the sidebar
+
+<details> 
+
+| Setting | Page Editor |
+|--------|--------|
+| ![Screenshot 2024-01-04 at 5 01 04 PM](https://github.com/10up/classifai/assets/6384299/39797c4d-2393-4f17-a549-6d1218d222e8) | ![Screenshot 2024-01-04 at 5 07 27 PM](https://github.com/10up/classifai/assets/6384299/9e457522-a320-4ded-b4fe-3ccc09bd00c2) |
+ 
+</detais> 
+
+**Expected Result:** 
+
+Only the enabled taxonomies (e.g., Category) appear for classification.
 
