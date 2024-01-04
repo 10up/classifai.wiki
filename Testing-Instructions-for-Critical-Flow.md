@@ -291,3 +291,42 @@ The Classify setting should not appear in the sidebar of WP Post Type., indicati
 
 Only the enabled taxonomies (e.g., Category) appear for classification.
 
+***
+
+
+### To verify that the 'Automatically Tag Content on Update' setting correctly fills taxonomy fields when enabled on the post/page editor.
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard.
+2. Go to a 'Post' or 'Page' creation/editing screen.
+3. Locate the 'Automatically Tag Content on Update' setting.
+4. Enable the 'Automatically Tag Content on Update' setting.
+5. Update the content of the post/page.
+6. Check the respective taxonomy fields after the update.
+
+**Expected Result:**
+
+The taxonomy fields should be automatically filled with relevant tags based on the updated content when the 'Automatically Tag Content on Update' setting is enabled.
+
+***
+
+###  'Automatically Tag Content on Update' Setting Disabled. 
+
+**To verify that, when the 'Automatically Tag Content on Update' setting is disabled, the 'Suggest Terms & Tags' button is enabled on the post/page editor.**
+
+
+**Test Steps:**
+
+1. Navigate to the WP Dashboard.
+2. Go to a 'Post' or 'Page' creation/editing screen.
+3. Locate the 'Automatically Tag Content on Update' setting.
+4. Ensure the 'Automatically Tag Content on Update' setting is disabled.
+5. Check the status of the 'Suggest Terms & Tags' button.
+
+**Expected Result:**
+
+The 'Suggest Terms & Tags' button should be enabled, allowing users to manually suggest terms and tags when the 'Automatically Tag Content on Update' setting is disabled.
+
+***
+
